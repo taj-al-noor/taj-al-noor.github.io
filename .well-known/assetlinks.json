@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.taj_al_noor.twa",
+        "sha256_cert_fingerprints": ["F4:FE:26:00:8A:61:02:1A:5A:4D:F9:BA:B8:AC:23:5D:9F:4A:BD:6F:A5:EB:75:65:A1:45:CE:2A:84:32:7F:29"]
+      }
+    }]
 
